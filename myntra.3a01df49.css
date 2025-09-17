@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  box-sizing: border-box;
+  background-color: #fff;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  display: flex;
+}
+
+.header {
+  z-index: 1000;
+  background-color: #fff;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100vw;
+  padding: 10px 20px;
+  display: flex;
+  position: sticky;
+  top: 0;
+  left: 0;
+  box-shadow: 0 0 15px #0000001e;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+}
+
+.nav {
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  display: flex;
+}
+
+.search {
+  color: #0000009a;
+  border: 1px solid orange;
+  border-radius: 10px;
+  width: 20rem;
+  height: 2.5rem;
+  padding-left: 30px;
+  padding-right: 30px;
+  font-size: 18px;
+}
+
+.actions {
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  display: flex;
+}
+
+.card {
+  text-align: center;
+  color: #073d0792;
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 1rem;
+  box-shadow: 0 0 15px 1px #0000001e;
+}
+
+.card:hover {
+  cursor: pointer;
+  background-color: #dfd7d7a1;
+}
+
+.card img {
+  border-radius: 20px;
+  width: 10rem;
+  height: 10rem;
+}
+
+.card-content {
+  text-align: center;
+}
+
+.foot {
+  background-color: #fff;
+  justify-content: center;
+  width: 100vw;
+  padding: 10px 20px;
+  display: flex;
+  box-shadow: 0 0 15px #0002;
+}
+
+.foot img {
+  width: 60rem;
+}
+
+button {
+  background-color: #fff;
+  border: none;
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+  height: 30px;
+  padding: 10px;
+  font-size: 15px;
+  display: flex;
+}
+
+button:hover {
+  background-color: #e3c56d30;
+  scale: 1.2;
+}
+/*# sourceMappingURL=myntra.3a01df49.css.map */
